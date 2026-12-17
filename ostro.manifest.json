@@ -1,0 +1,33 @@
+{
+  "schemaVersion": "1.0",
+  "type": "skills",
+  "slug": "automated-vitest-verification",
+  "displayName": "Automated Vitest & Regression Verification",
+  "version": "1.0.0",
+  "category": "testing",
+  "tags": [
+    "testing",
+    "vitest",
+    "unit-test",
+    "tdd",
+    "qa"
+  ],
+  "publisherTier": "official_default",
+  "removable": true,
+  "audience": "agent_callable",
+  "description": "Structures fast, deterministic Vitest unit and integration test suites covering happy paths, edge cases, and security boundaries.",
+  "author": "Amar Kumar Singh <amar@ostrojs.com> (https://github.com/OstroCowork)",
+  "license": "Apache-2.0",
+  "homepage": "https://github.com/OstroCowork/automated-vitest-verification#readme",
+  "bugs": {
+    "url": "https://github.com/OstroCowork/automated-vitest-verification/issues"
+  },
+  "repository": {
+    "type": "git",
+    "provider": "github",
+    "url": "https://github.com/OstroCowork/automated-vitest-verification.git",
+    "directory": "",
+    "branch": "main",
+    "browseUrl": "https://github.com/OstroCowork/automated-vitest-verification"
+  }
+}
